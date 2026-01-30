@@ -1,0 +1,94 @@
+.leagueWrapper {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 16px;
+  margin: 10px 0px;
+}
+
+.league {
+  cursor: pointer;
+  background: #eee;
+  border-radius: 4px;
+  padding: 10px;
+}
+
+.modalOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  animation: fadeIn 0.3s ease-out;
+}
+
+.modalContent {
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  max-width: 500px;
+  width: 100%;
+  text-align: center;
+  animation: scaleIn 0.3s ease-out;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 18px;
+  min-height: 200px;
+}
+
+.modalImage {
+  max-width: 100%;
+  object-fit: contain;
+}
+
+.errorMessage {
+  background: #f44336;
+  padding: 10px;
+  text-align: center;
+  color: #ffffff;
+  margin: 10px;
+}
+
+.filterBar {
+  background: #eee;
+  display: flex;
+  padding: 12px;
+  border-radius: 4px;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.filterInput {
+  width: 100%;
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+}
+
+.filterDropdown {
+  padding: 10px;
+  border: none;
+}
+
+.leagueLoading {
+  background: #eee;
+  margin-top: 10px;
+  min-height: 200px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 18px;
+}
+
+.appHeading {
+  background: #f44336;
+  color: #ffffff;
+  text-align: center;
+  padding: 20px;
+}
